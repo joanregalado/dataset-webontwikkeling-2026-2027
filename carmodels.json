@@ -19,7 +19,7 @@
       "id": 1,
       "name": "Volkswagen",
       "country": "Germany",
-      "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/volkswagen.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/volkswagen.png"
     }
   },
   {
@@ -41,7 +41,7 @@
       "id": 2,
       "name": "Toyota",
       "country": "Japan",
-      "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/toyota.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/toyota.png"
     }
   },
   {
@@ -63,7 +63,7 @@
       "id": 3,
       "name": "Ford",
       "country": "United States",
-      "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/ford.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/ford.png"
     }
   },
   {
@@ -85,7 +85,7 @@
       "id": 4,
       "name": "BMW",
       "country": "Germany",
-      "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/bmw.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/bmw.png"
     }
   },
   {
@@ -107,7 +107,7 @@
       "id": 5,
       "name": "Audi",
       "country": "Germany",
-      "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/audi.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/audi.png"
     }
   },
   {
@@ -151,7 +151,7 @@
       "id": 7,
       "name": "Renault",
       "country": "France",
-      "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/renault.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/renault.png"
     }
   },
   {
@@ -173,7 +173,7 @@
       "id": 8,
       "name": "Peugeot",
       "country": "France",
-      "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/peugeot.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/peugeot.png"
     }
   },
   {
@@ -195,7 +195,7 @@
       "id": 9,
       "name": "Kia",
       "country": "South Korea",
-      "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/kia.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/kia.png"
     }
   },
   {
@@ -217,7 +217,7 @@
       "id": 10,
       "name": "Hyundai",
       "country": "South Korea",
-      "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/hyundai.jpg"
+      "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/hyundai.png"
     }
   }
 ]

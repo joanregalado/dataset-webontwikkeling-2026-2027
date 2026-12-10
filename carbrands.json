@@ -6,7 +6,7 @@
     "foundedYear": 1937,
     "isActive": true,
     "foundedDate": "1937-05-28",
-    "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/volkswagen.jpg",
+    "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/volkswagen.png",
     "country": "Germany",
     "specialties": [
       "compact cars",
@@ -21,7 +21,7 @@
     "foundedYear": 1937,
     "isActive": true,
     "foundedDate": "1937-08-28",
-    "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/toyota.jpg",
+    "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/toyota.png",
     "country": "Japan",
     "specialties": [
       "hybrid cars",
@@ -36,7 +36,7 @@
     "foundedYear": 1903,
     "isActive": true,
     "foundedDate": "1903-06-16",
-    "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/ford.jpg",
+    "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/ford.png",
     "country": "United States",
     "specialties": [
       "pickup trucks",
@@ -51,7 +51,7 @@
     "foundedYear": 1916,
     "isActive": true,
     "foundedDate": "1916-03-07",
-    "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/bmw.jpg",
+    "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/bmw.png",
     "country": "Germany",
     "specialties": [
       "premium cars",
@@ -66,7 +66,7 @@
     "foundedYear": 1909,
     "isActive": true,
     "foundedDate": "1909-07-16",
-    "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/audi.jpg",
+    "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/audi.png",
     "country": "Germany",
     "specialties": [
       "quattro technology",
@@ -96,7 +96,7 @@
     "foundedYear": 1899,
     "isActive": true,
     "foundedDate": "1899-02-25",
-    "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/renault.jpg",
+    "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/renault.png",
     "country": "France",
     "specialties": [
       "city cars",
@@ -111,7 +111,7 @@
     "foundedYear": 1810,
     "isActive": true,
     "foundedDate": "1896-01-01",
-    "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/peugeot.jpg",
+    "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/peugeot.png",
     "country": "France",
     "specialties": [
       "city cars",
@@ -126,7 +126,7 @@
     "foundedYear": 1944,
     "isActive": true,
     "foundedDate": "1944-12-01",
-    "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/kia.jpg",
+    "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/kia.png",
     "country": "South Korea",
     "specialties": [
       "value for money",
@@ -141,7 +141,7 @@
     "foundedYear": 1967,
     "isActive": true,
     "foundedDate": "1967-12-29",
-    "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/hyundai.jpg",
+    "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/hyundai.png",
     "country": "South Korea",
     "specialties": [
       "electric cars",
