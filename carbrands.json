@@ -110,7 +110,7 @@
     "description": "Peugeot is a French car brand known for its iconic lion logo, comfortable ride quality and modern interior design.",
     "foundedYear": 1810,
     "isActive": true,
-    "foundedDate": "1896-01-01",
+    "foundedDate": "1810-09-26",
     "logoUrl": "https://raw.githubusercontent.com/joanregalado/dataset-webontwikkeling-2026-2027/main/images/peugeot.png",
     "country": "France",
     "specialties": [
